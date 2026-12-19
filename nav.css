@@ -1,3 +1,14 @@
+/* Keep the longer "Book a 15-minute demo" CTA from squeezing the brand lockup. */
+.brand{flex:none}
+.brand .b-text{min-width:max-content}
+.brand .b-eyebrow{white-space:nowrap}
+.nav-outer.scrolled .pill{max-width:min(980px, calc(100vw - 40px))}
+@media (min-width:881px) and (max-width:1080px){
+  .pill{gap:16px}
+  .nav-links{gap:18px}
+  .nav-links a.cta{padding:10px 16px;font-size:13.5px}
+}
+
 /* Site menus (scripts/build-nav.cjs writes the markup; nav.js opens them).
    Products is a wide Videa-style panel: products grouped by job, each with an
    icon and a one-liner, plus one featured post. Learn and Company are narrow.

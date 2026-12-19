@@ -8,11 +8,11 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<meta name="description" content="Bella helps dental treatment coordinators win more cases: rehearse with a realistic AI patient, get coached on real consults, and track case acceptance.">
+<meta name="description" content="Bella is an AI roleplay practice tool for dental treatment coordinators, building toward improved case acceptance. Bella Voice coaches real consults; Treatment Desk builds chairside estimates.">
 <link rel="canonical" href="https://bellacoach.com/">
 <meta property="og:site_name" content="Bella">
 <meta property="og:title" content="Bella — AI Training for Dental Treatment Coordinators">
-<meta property="og:description" content="Rehearse treatment-plan conversations with a realistic AI patient, get coached on real consults, and track case acceptance.">
+<meta property="og:description" content="Bella is an AI roleplay practice tool for dental treatment coordinators, building toward improved case acceptance. Bella Voice coaches real consults; Treatment Desk builds chairside estimates.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bellacoach.com/">
 <meta property="og:image" content="https://bellacoach.com/og-image.png">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="Bella — AI coaching for dental treatment coordinators. Practice the conversation before it counts.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bella — AI Training for Dental Treatment Coordinators">
-<meta name="twitter:description" content="Rehearse treatment-plan conversations with a realistic AI patient, get coached on real consults, and track case acceptance.">
+<meta name="twitter:description" content="Bella is an AI roleplay practice tool for dental treatment coordinators, building toward improved case acceptance. Bella Voice coaches real consults; Treatment Desk builds chairside estimates.">
 <meta name="twitter:image" content="https://bellacoach.com/og-image.png">
 <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -499,6 +499,31 @@ a.nav-dd__item:hover{background:#faf9f8}
   max-width: 980px;
   margin: 72px auto 0;
 }
+.fff { padding: var(--sec-y) 0; }
+.fff__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 980px;
+  margin: 54px auto 0;
+}
+.fff__card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 26px 24px;
+}
+.fff__card h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+.fff__card p { font-size: 15.5px; line-height: 1.65; color: var(--muted); margin: 0; }
+.fff__card a { color: var(--amber-text); text-underline-offset: 3px; }
+.fff__more { text-align: center; margin: 28px auto 0; max-width: 58ch; font-size: 15.5px; color: var(--muted); }
+.fff__more a { color: var(--amber-text); font-weight: 600; text-underline-offset: 3px; }
 .pillar { display: grid; grid-template-columns: 46px 1fr; gap: 20px; align-items: start; }
 .pillar__ic {
   width: 46px;
@@ -535,6 +560,7 @@ a.nav-dd__item:hover{background:#faf9f8}
   .heroV2 { min-height: auto; padding: 132px 0 var(--sec-y); }
 
   .pillars__grid { grid-template-columns: 1fr; gap: 38px; margin-top: 54px; }
+  .fff__grid { grid-template-columns: 1fr; gap: 16px; margin-top: 36px; }
 }
 
 /* Motion is decoration here; the content stands without it. */
@@ -918,12 +944,12 @@ a.nav-dd__item:hover{background:#faf9f8}
       "email": "nick@bellacoach.com",
       "founder": { "@type": "Person", "name": "Nick Fairbanks" },
       "foundingDate": "2025",
-      "description": "AI coaching software for dental treatment coordinators.",
+      "description": "Bella is an AI roleplay practice tool for dental treatment coordinators. Bella Coach is the core product, including a live warmth meter for roleplay. Bella Voice coaches real consults. Treatment Desk is an add-on for chairside estimates. When clients use Treatment Desk or consult features, Bella handles patient data under HIPAA with a BAA.",
       "sameAs": [
-        "https://www.instagram.com/bellacoach.app",
+        "https://www.instagram.com/belladentalcoach/",
         "https://x.com/bellacoach_app",
         "https://www.facebook.com/bellacoachapp",
-        "https://www.tiktok.com/@bellacoach.app",
+        "https://www.tiktok.com/@belladentalcoach",
         "https://www.linkedin.com/company/bellacoach-app/"
       ]
     },
@@ -954,7 +980,7 @@ a.nav-dd__item:hover{background:#faf9f8}
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "url": "https://app.bellacoach.com",
-      "description": "Dental treatment coordinators rehearse treatment-plan conversations with realistic AI patients and receive coaching feedback. Built for dental practices, groups and DSOs.",
+      "description": "Bella is an AI roleplay practice tool for dental treatment coordinators. Coordinators rehearse treatment-plan conversations with realistic AI patients and receive coaching feedback. Bella Voice coaches real consults, and Treatment Desk is an add-on for chairside estimates. Built for dental practices, groups and DSOs.",
       "publisher": { "@id": "https://bellacoach.com/#organization" }
     }
   ]
@@ -965,6 +991,14 @@ a.nav-dd__item:hover{background:#faf9f8}
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Bella?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bella is an AI roleplay practice tool for dental treatment coordinators. The core objection move is Feel-Felt-Found: a true, anonymous third-party story in Found about someone else who waited on treatment and what waiting cost them. Bella is building toward improved case acceptance. Book a 15-minute demo at bellacoach.com."
+      }
+    },
     {
       "@type": "Question",
       "name": "Who is Bella actually for?",
@@ -986,7 +1020,7 @@ a.nav-dd__item:hover{background:#faf9f8}
       "name": "Do we have to record real patients to get value out of it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Role-play stands entirely on its own — unlimited reps against AI patients, scored, with no patient data involved at all. Recording real consults is a separate capability behind its own gates, and plenty of practices will start without it."
+        "text": "No. AI roleplay practice uses no patient data at all — unlimited reps against AI patients, scored, with nothing from a real chart. Treatment Desk, the add-on for chairside estimates, and real-consult features such as Bella Voice are built for HIPAA compliance with a BAA. Those features stay off until a Business Associate Agreement is signed."
       }
     },
     {
@@ -994,7 +1028,7 @@ a.nav-dd__item:hover{background:#faf9f8}
       "name": "What happens to a recording?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Consent is captured before anything is recorded. Audio is deleted after 90 days; the transcript and the coaching survive it, so the lesson outlives the recording. Recording stays switched off for an account until a BAA is in place — that is a gate in the software, not a policy we ask people to remember."
+        "text": "AI roleplay practice uses no patient data at all. For real-consult features, consent is captured before anything is recorded. Audio is deleted after 90 days; the transcript and the coaching survive it, so the lesson outlives the recording. Treatment Desk and real-consult features stay switched off until a BAA is in place — that is a gate in the software, not a policy we ask people to remember."
       }
     },
     {
@@ -1015,10 +1049,26 @@ a.nav-dd__item:hover{background:#faf9f8}
     },
     {
       "@type": "Question",
+      "name": "Does Bella give CE credit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Feel-Felt-Found?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Feel-Felt-Found is an objection-handling model with three beats. Feel names the hesitation. Felt acknowledges that other families have felt the same. Found is the core move: a true, anonymous third-party story about someone else who waited on treatment and what waiting cost them. It is not scripted filler, and it is not agree-first-then-ask alone. Read how this works when a parent needs to think about it."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "What does it cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on how many offices you have and which products you use. Book a demo and we’ll put together a plan and a quote for your practice."
+        "text": "It depends on how many offices you have and which products you use. Book a 15-minute demo and we’ll put together a plan and a quote for your practice."
       }
     }
   ]
@@ -1081,7 +1131,7 @@ a.nav-dd__item:hover{background:#faf9f8}
         </div>
       </div>
       <a href="https://app.bellacoach.com">Sign in</a>
-      <a href="#book-demo" class="cta" data-demo>Book a demo</a>
+      <a href="#book-demo" class="cta" data-demo>Book a 15-minute demo</a>
     </div>
       <button type="button" class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
@@ -1105,13 +1155,15 @@ a.nav-dd__item:hover{background:#faf9f8}
     <h1 class="rise r2">Practice the treatment-plan conversation <em>before it counts.</em></h1>
 
     <p class="heroV2__lead rise r3">
-      Your treatment coordinators get one shot at the conversation that decides the
-      case. Bella lets them rehearse it against a patient who pushes back like the
-      real thing &#8212; then coaches them on the consults they actually had.
+      Bella is an AI roleplay practice tool for dental treatment coordinators.
+      Your team gets one shot at the conversation that decides the case.
+      Bella Coach lets them rehearse it against a patient who pushes back like the
+      real thing. Bella Voice coaches the consults they actually had, and
+      Treatment Desk builds chairside estimates.
     </p>
 
     <div class="heroV2__actions rise r4">
-      <a href="#book-demo" class="btn-solid" data-demo>Book a demo</a>
+      <a href="#book-demo" class="btn-solid" data-demo>Book a 15-minute demo</a>
       <a href="#video" class="link-arrow" id="seeHow">See how it works &#8594;</a>
     </div>
 
@@ -1135,7 +1187,7 @@ a.nav-dd__item:hover{background:#faf9f8}
         <div class="meet-transcript" id="meetTranscript" hidden>
           <p>Hi, I&#8217;m Bella. Your real-time dental coach.</p>
           <p>I help treatment coordinators get better at the conversation that matters most: the one where a parent decides yes or no on their child&#8217;s care.</p>
-          <p>Learn the fundamentals, one step at a time. Practice with an AI parent who pushes back just like the real thing. Ask me anything before you walk into a tough case. And watch your real numbers move as you get sharper.</p>
+          <p>Learn the fundamentals, one step at a time. Practice with an AI parent who pushes back just like the real thing. Ask me anything before you walk into a tough case. And keep building toward improved case acceptance as you get sharper.</p>
           <p>Practice the conversation before it counts.</p>
         </div>
         <audio id="meetAudio" src="/audio/bella-intro.mp3" preload="none"></audio>
@@ -1207,7 +1259,7 @@ a.nav-dd__item:hover{background:#faf9f8}
   <div class="wrap">
     <div class="pillars__head reveal">
       <span class="eyebrow">What Bella does</span>
-      <h2>Four things that increase case acceptance</h2>
+      <h2>Four things for teams building toward improved case acceptance</h2>
       <p>
         Not a course your team watches once. A loop they run every week &#8212;
         rehearse, present, review, improve.
@@ -1411,6 +1463,35 @@ a.nav-dd__item:hover{background:#faf9f8}
   </div>
 </section>
 
+<section id="feel-felt-found" class="fff">
+  <div class="wrap">
+    <div class="pillars__head reveal">
+      <span class="eyebrow">Objection handling</span>
+      <h2>Feel-Felt-Found, used properly</h2>
+      <p>
+        The core move is a true, anonymous third-party story in Found about someone
+        else who waited on treatment and what waiting cost them. Scripted filler,
+        or agreeing first and then asking, is not the model.
+      </p>
+    </div>
+    <div class="fff__grid reveal d1">
+      <article class="fff__card">
+        <h3>Feel</h3>
+        <p>Name the hesitation in the parent&#8217;s own terms. Cost, a spouse, or &#8220;I need to think about it&#8221; are different conversations.</p>
+      </article>
+      <article class="fff__card">
+        <h3>Felt</h3>
+        <p>Acknowledge that other families have felt the same way. That is empathy. It is not the close, and it is not the whole answer.</p>
+      </article>
+      <article class="fff__card">
+        <h3>Found</h3>
+        <p>Tell a true, anonymous story of someone else who waited, and what waiting cost them. Never invent the story.</p>
+      </article>
+    </div>
+    <p class="fff__more reveal d2"><a href="/blog/parent-needs-to-think-about-it">See how this works when a parent says &#8220;I need to think about it&#8221; &#8594;</a></p>
+  </div>
+</section>
+
 <div class="arcband" aria-hidden="true"></div>
 
 
@@ -1520,6 +1601,10 @@ a.nav-dd__item:hover{background:#faf9f8}
 
     <div class="faq__list reveal d1">
       <details class="faq__item">
+        <summary class="faq__q">What is Bella?<span class="faq__ic" aria-hidden="true"></span></summary>
+        <div class="faq__a"><p>Bella is an AI roleplay practice tool for dental treatment coordinators. The core objection move is Feel-Felt-Found: a true, anonymous third-party story in Found about someone else who waited on treatment and what waiting cost them. Bella is building toward improved case acceptance. Book a 15-minute demo at bellacoach.com.</p></div>
+      </details>
+      <details class="faq__item">
         <summary class="faq__q">Who is Bella actually for?<span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Treatment coordinators, and anyone else who ends up presenting treatment &#8212; office managers, associates stepping into case presentation, front desk covering a consult. If someone in your practice sits down and explains a plan and a number, Bella is for them &#8212; from single-location practices to dental groups and DSOs.</p></div>
       </details>
@@ -1529,11 +1614,11 @@ a.nav-dd__item:hover{background:#faf9f8}
       </details>
       <details class="faq__item">
         <summary class="faq__q">Do we have to record real patients to get value out of it?<span class="faq__ic" aria-hidden="true"></span></summary>
-        <div class="faq__a"><p>No. Role-play stands entirely on its own &#8212; unlimited reps against AI patients, scored, with no patient data involved at all. Recording real consults is a separate capability behind its own gates, and plenty of practices will start without it.</p></div>
+        <div class="faq__a"><p>No. AI roleplay practice uses no patient data at all &#8212; unlimited reps against AI patients, scored, with nothing from a real chart. Treatment Desk, the add-on for chairside estimates, and real-consult features such as Bella Voice are built for HIPAA compliance with a BAA. Those features stay off until a Business Associate Agreement is signed.</p></div>
       </details>
       <details class="faq__item">
         <summary class="faq__q">What happens to a recording?<span class="faq__ic" aria-hidden="true"></span></summary>
-        <div class="faq__a"><p>Consent is captured before anything is recorded. Audio is deleted after 90 days; the transcript and the coaching survive it, so the lesson outlives the recording. Recording stays switched off for an account until a BAA is in place &#8212; that is a gate in the software, not a policy we ask people to remember.</p></div>
+        <div class="faq__a"><p>AI roleplay practice uses no patient data at all. For real-consult features, consent is captured before anything is recorded. Audio is deleted after 90 days; the transcript and the coaching survive it, so the lesson outlives the recording. Treatment Desk and real-consult features stay switched off until a BAA is in place &#8212; that is a gate in the software, not a policy we ask people to remember.</p></div>
       </details>
       <details class="faq__item">
         <summary class="faq__q">Does it work for our specialty?<span class="faq__ic" aria-hidden="true"></span></summary>
@@ -1544,12 +1629,20 @@ a.nav-dd__item:hover{background:#faf9f8}
         <div class="faq__a"><p>Generic training teaches a script. Bella scores against your own playbook, and then against what the conversation actually produced &#8212; whether the case was accepted and paid, by coordinator and by office. It is measured where it matters, not self-reported.</p></div>
       </details>
       <details class="faq__item">
+        <summary class="faq__q">Does Bella give CE credit?<span class="faq__ic" aria-hidden="true"></span></summary>
+        <div class="faq__a"><p>No.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q">What is Feel-Felt-Found?<span class="faq__ic" aria-hidden="true"></span></summary>
+        <div class="faq__a"><p>Feel-Felt-Found is an objection-handling model with three beats. Feel names the hesitation. Felt acknowledges that other families have felt the same. Found is the core move: a true, anonymous third-party story about someone else who waited on treatment and what waiting cost them. It is not scripted filler, and it is not agree-first-then-ask alone. <a href="/blog/parent-needs-to-think-about-it">Read how this works when a parent needs to think about it</a>.</p></div>
+      </details>
+      <details class="faq__item">
         <summary class="faq__q">What does it cost?<span class="faq__ic" aria-hidden="true"></span></summary>
-        <div class="faq__a"><p>It depends on how many offices you have and which products you use. <a href="#book-demo" data-demo>Book a demo</a> and we&#8217;ll put together a plan and a quote for your practice.</p></div>
+        <div class="faq__a"><p>It depends on how many offices you have and which products you use. <a href="#book-demo" data-demo>Book a 15-minute demo</a> and we&#8217;ll put together a plan and a quote for your practice.</p></div>
       </details>
     </div>
 
-    <p class="faq__more reveal d2">Still deciding? <a href="#book-demo" data-demo>Book a demo</a> and bring the objection your team loses on most.</p>
+    <p class="faq__more reveal d2">Still deciding? <a href="#book-demo" data-demo>Book a 15-minute demo</a> and bring the objection your team loses on most.</p>
   </div>
 </section>
 
@@ -1573,7 +1666,7 @@ a.nav-dd__item:hover{background:#faf9f8}
   <div class="wrap">
     <h2 class="reveal">Give the team the reps <span class="g">before</span> the stakes are real.</h2>
     <p class="sub reveal d1">A fifteen-minute walkthrough — a live treatment-plan conversation, scored against your own playbook. No setup.</p>
-    <a href="#book-demo" class="btn-solid reveal d2" data-demo>Book a demo</a>
+    <a href="#book-demo" class="btn-solid reveal d2" data-demo>Book a 15-minute demo</a>
   </div>
 </section>
 
@@ -1588,10 +1681,10 @@ a.nav-dd__item:hover{background:#faf9f8}
         <div class="foot-tag">Practice the conversation before it counts.</div>
       </div>
       <div class="socials">
-        <a href="https://www.instagram.com/bellacoach.app" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.86s0 3.59-.07 4.86c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.86.07s-3.59 0-4.86-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.59 2.2 15.2 2.2 12s0-3.59.07-4.86c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.41 2.21 8.8 2.2 12 2.2zm0 1.62c-3.15 0-3.52.01-4.77.07-1.15.05-1.77.25-2.18.41-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.36 1.03-.41 2.18-.06 1.25-.07 1.62-.07 4.77s.01 3.52.07 4.77c.05 1.15.25 1.77.41 2.18.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.36 2.18.41 1.25.06 1.62.07 4.77.07s3.52-.01 4.77-.07c1.15-.05 1.77-.25 2.18-.41.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.36-1.03.41-2.18.06-1.25.07-1.62.07-4.77s-.01-3.52-.07-4.77c-.05-1.15-.25-1.77-.41-2.18a3.6 3.6 0 0 0-.88-1.35 3.6 3.6 0 0 0-1.35-.88c-.41-.16-1.03-.36-2.18-.41-1.25-.06-1.62-.07-4.77-.07zm0 2.76a5.42 5.42 0 1 1 0 10.84 5.42 5.42 0 0 1 0-10.84zm0 8.94a3.52 3.52 0 1 0 0-7.04 3.52 3.52 0 0 0 0 7.04zm6.9-9.15a1.27 1.27 0 1 1-2.53 0 1.27 1.27 0 0 1 2.53 0z"/></svg></a>
+        <a href="https://www.instagram.com/belladentalcoach/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.86s0 3.59-.07 4.86c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.86.07s-3.59 0-4.86-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.59 2.2 15.2 2.2 12s0-3.59.07-4.86c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.41 2.21 8.8 2.2 12 2.2zm0 1.62c-3.15 0-3.52.01-4.77.07-1.15.05-1.77.25-2.18.41-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.36 1.03-.41 2.18-.06 1.25-.07 1.62-.07 4.77s.01 3.52.07 4.77c.05 1.15.25 1.77.41 2.18.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.36 2.18.41 1.25.06 1.62.07 4.77.07s3.52-.01 4.77-.07c1.15-.05 1.77-.25 2.18-.41.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.36-1.03.41-2.18.06-1.25.07-1.62.07-4.77s-.01-3.52-.07-4.77c-.05-1.15-.25-1.77-.41-2.18a3.6 3.6 0 0 0-.88-1.35 3.6 3.6 0 0 0-1.35-.88c-.41-.16-1.03-.36-2.18-.41-1.25-.06-1.62-.07-4.77-.07zm0 2.76a5.42 5.42 0 1 1 0 10.84 5.42 5.42 0 0 1 0-10.84zm0 8.94a3.52 3.52 0 1 0 0-7.04 3.52 3.52 0 0 0 0 7.04zm6.9-9.15a1.27 1.27 0 1 1-2.53 0 1.27 1.27 0 0 1 2.53 0z"/></svg></a>
         <a href="https://www.facebook.com/bellacoachapp" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.9 3.78-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94z"/></svg></a>
         <a href="https://x.com/bellacoach_app" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.82l4.71 6.23 5.46-6.23zm-1.16 17.52h1.83L7.01 4.13H5.04l12.04 15.64z"/></svg></a>
-        <a href="https://www.tiktok.com/@bellacoach.app" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.2v12.93a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .77-5.06V8.1a5.77 5.77 0 0 0-.77-.05A5.78 5.78 0 1 0 15.3 14.6V8.66a7.5 7.5 0 0 0 4.37 1.4V6.86a4.28 4.28 0 0 1-3.07-1.04z"/></svg></a>
+        <a href="https://www.tiktok.com/@belladentalcoach" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.2v12.93a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .77-5.06V8.1a5.77 5.77 0 0 0-.77-.05A5.78 5.78 0 1 0 15.3 14.6V8.66a7.5 7.5 0 0 0 4.37 1.4V6.86a4.28 4.28 0 0 1-3.07-1.04z"/></svg></a>
         <a href="https://www.linkedin.com/company/bellacoach-app/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
       </div>
     </div>
@@ -1614,7 +1707,7 @@ a.nav-dd__item:hover{background:#faf9f8}
   <div class="modal" id="demoModalCard">
     <button class="modal-close" id="demoClose" aria-label="Close">&#10005;</button>
     <div class="mform">
-      <h3>Book a walkthrough</h3>
+      <h3>Book a 15-minute demo</h3>
       <p class="msub">Tell us a bit about your practice. We&#8217;ll be in touch within 24 hours to schedule 15 minutes.</p>
       <form id="demoForm" action="https://formspree.io/f/xykvbbjo" method="POST">
         <input type="hidden" name="plan"><input type="hidden" name="source_page">

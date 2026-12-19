@@ -1,23 +1,32 @@
 # Product Marketing Context
 
-**Document version:** v4
+**Document version:** v5
 **Last updated:** 2026-12-19
 
-Drafted from the live site copy (index, pricing, product pages, blog, privacy, terms) plus the decisions in the 16 Oct 2026 SEO roadmap, then updated on 2026-12-19 with Nick's approved positioning. Items marked **[confirm]** are inferred, not stated by the team.
+Drafted from the live site copy (index, pricing, product pages, blog, privacy, terms) plus the decisions in the 16 Oct 2026 SEO roadmap, then updated on 2026-12-19 with Nick's confirmed product architecture. Items marked **[confirm]** are inferred, not stated by the team.
 
 **Private half:** this repo is public, so prices, sales numbers and customer counts live in `.agents/product-marketing.private.md` (git-ignored, on Nick's machine only). Read both. Never copy anything from the private file into this one, the site, or a commit.
 
 **The one KPI (Nick, 2026-11-19):** get leads and convert them to sales. Every marketing task is judged by whether it moves **walkthroughs booked per week**, then **walkthroughs held**, then **offices paying**. The lead log is `bella-projects/outreach/leads.csv`.
 
 ## Product Overview
-**Plain definition:** Bella (Bella Dental Coach, by Bella Coach LLC) is an AI roleplay practice tool for dental treatment coordinators.
+**Plain definition:** Bella is an AI roleplay practice tool for dental treatment coordinators.
 **One-liner:** Bella lets dental treatment coordinators rehearse the treatment-plan conversation against a realistic AI patient.
-**What it does:** Coordinators run role-play reps against AI patients who push back, then get scored against the practice's own playbook. **Bella Coach** is the role-play product: 14 patient personas across specialties and three difficulty levels.
+**What it does:** Coordinators run role-play reps against AI patients who push back, then get scored against the practice's own playbook. **Bella Coach** is the core AI roleplay product: 14 patient personas across specialties and three difficulty levels, plus a live **warmth meter** that helps coordinators read how the conversation is going during roleplay. Role-play uses no patient data.
+**Also in the product (confirmed 2026-12-18):**
+- **Bella Voice** (`/bella-voice`) is a legitimate product feature for coaching real consults. Keep `/bella-voice` and its homepage/nav coverage.
+- **Treatment Desk** (`/treatment-desk`) is a legitimate add-on for chairside treatment estimates. When clients use Treatment Desk or consult features, Bella handles patient data under HIPAA with a BAA. Keep `/treatment-desk` and the HIPAA/BAA section.
+- **Coming soon (leave untouched):** Bella Onboard, Bella Credentials.
+- Homepage ROI calculator stays intact as-is.
 **Product category:** Building toward improved case acceptance. Never promise a lift, and never fabricate numbers, ROI, or rankings. Searches use "treatment coordinator training", "dental case presentation", "objection handling", "case acceptance".
 **Product type:** B2B software (web app at app.bellacoach.com).
-**Business model:** Custom pricing packages that vary by practice. On 2026-10-18 Nick removed the public pricing page: /pricing redirects to Book a demo, and the price is quoted after the walkthrough. **Never put a price in public copy, schema, cold email or reply drafts.** Never say "month-to-month software". [confirm the current price list before quoting]
+**Business model:** Custom pricing packages that vary by practice. On 2026-10-18 Nick removed the public pricing page: /pricing redirects to Book a 15-minute demo, and the price is quoted after the walkthrough. **Never put a price in public copy, schema, cold email or reply drafts.** Never say "month-to-month software". [confirm the current price list before quoting]
 **Hard facts (do not drift):**
-- Role-play uses no patient data.
+- Bella is an AI roleplay practice tool for dental treatment coordinators.
+- Bella Coach is the core AI roleplay product and includes the warmth meter. Role-play uses no patient data.
+- Bella Voice is a legitimate feature for coaching real consults.
+- Treatment Desk is a legitimate add-on for chairside treatment estimates.
+- AI roleplay practice uses no patient data at all. Treatment Desk and real-consult features are built for HIPAA compliance with a BAA.
 - Bella gives no CE credit.
 - Never use the phrase "month-to-month software".
 - Tagline: "Practice the conversation before it counts."
@@ -25,7 +34,9 @@ Drafted from the live site copy (index, pricing, product pages, blog, privacy, t
 - Legal entity: Bella Coach LLC. Founded 2025 in Tustin, CA.
 - Custom pricing packages that vary by practice.
 - Target buyers: dentists, dental owners, dental office managers. Also built for dental treatment coordinators and DSOs.
-**Pending Nick's explicit decision (do not add to new copy, and do not retire, without his sign-off):** Bella Voice (`/bella-voice`), Treatment Desk (`/treatment-desk`), the warmth meter, and HIPAA/BAA copy. Leave the live pages and existing homepage/nav mentions as they are until he decides.
+- Instagram: https://www.instagram.com/belladentalcoach/
+- TikTok: https://www.tiktok.com/@belladentalcoach
+- Keep intact: https://x.com/bellacoach_app, https://www.facebook.com/bellacoachapp, https://www.linkedin.com/company/bellacoach-app/
 
 ## Target Audience
 **Target companies:** US dental practices, multi-location groups and DSOs. Lead specialty is pediatric (first partner: Children's Dental FunZone), but sold to all specialties (pediatric, orthodontics, oral surgery, general per the original brief) **[confirm list]**.
@@ -35,20 +46,20 @@ Drafted from the live site copy (index, pricing, product pages, blog, privacy, t
 **Jobs to be done:**
 - Get a new or average coordinator presenting treatment confidently without learning on real patients.
 - See which coordinator and office actually move case acceptance, measured on accepted and paid, not self-reported.
-- Coach real consults without a manager sitting in on every one. **Pending Nick's decision on Bella Voice; do not add this to new copy.**
+- Coach real consults without a manager sitting in on every one, with Bella Voice.
 **Use cases:**
 - Rehearsing a specific objection ("I need to think about it", "let me check with my husband", "he's not in pain").
-- Building an estimate at the chair and tracking the follow-up. **Pending Nick's decision on Treatment Desk; do not add this to new copy.**
-- Reviewing a recorded consult and turning the moment it turned into a rehearsal. **Pending Nick's decision on Bella Voice; do not add this to new copy.**
+- Building an estimate at the chair and tracking the follow-up, with Treatment Desk.
+- Reviewing a recorded consult and turning the moment it turned into a rehearsal, with Bella Voice.
 - Interviewing/onboarding a new treatment coordinator **[confirm as supported use]**.
 
 ## Personas
 | Persona | Cares about | Challenge | Value we promise |
 |---------|-------------|-----------|------------------|
 | Treatment coordinator (user) | Not fumbling the number; confidence; not feeling pushy | Learned by shadowing; first reps are on real families | Unlimited reps against a patient who pushes back, feedback during the rep |
-| Office manager / regional (champion) | Consistent presentations across coordinators and offices | Can't sit in on every consult; coaching is anecdotal | Reports by coordinator and office. Voice reviews are pending Nick's decision; do not add them to new copy. |
+| Office manager / regional (champion) | Consistent presentations across coordinators and offices | Can't sit in on every consult; coaching is anecdotal | Reports by coordinator and office, plus Bella Voice reviews of real consults. |
 | Owner / COO / DSO leader (decision maker, financial buyer) | Production and case acceptance | Coordinators are the biggest lever on production but untrained | Building toward improved case acceptance. Never invent ROI figures. |
-| Compliance / privacy owner (technical influencer) | Patient privacy | Practices ask whether role-play needs patient data | Role-play uses no patient data. HIPAA/BAA copy is pending Nick's decision; do not add it to new copy. |
+| Compliance / privacy owner (technical influencer) | Patient privacy | Practices ask whether role-play needs patient data | AI roleplay practice uses no patient data at all. Treatment Desk and real-consult features are built for HIPAA compliance with a BAA. |
 
 ## Problems & Pain Points
 **Core problem:** Case acceptance turns on one conversation, and most coordinators never get to practice it; they learn by shadowing, on real families, with revenue on the line.
@@ -72,21 +83,25 @@ Drafted from the live site copy (index, pricing, product pages, blog, privacy, t
 - A patient that pushes back like the real thing (personas built around specific objections; harder levels withhold information).
 - Scored against the practice's own playbook, not a generic rubric.
 - Role-play uses no patient data.
-- Pending Nick's decision, do not add to new copy or retire without sign-off: live warmth meter; Treatment Desk; Bella Voice / the Rewind; HIPAA/BAA recording claims.
+- Live warmth meter on Bella Coach roleplay.
+- Treatment Desk for chairside estimates, behind a BAA.
+- Bella Voice / the Rewind for coaching real consults, behind consent and a BAA.
+- HIPAA/BAA handling when clients use Treatment Desk or consult features.
 **How we do it differently:** Built from real consults that went badly ("came from the operatory, not a whiteboard").
 **Why that's better:** The reps happen before the stakes are real, and the improvement shows in the number the practice already tracks.
 **Why customers choose us:** **[confirm from sales calls]**
 
 ## Objections
-**Core objection-handling model:** Feel-Felt-Found. Ground it in a true, anonymous third-party story of someone else who waited and what waiting cost them. Never invent stories.
+**Core objection-handling model:** Feel-Felt-Found. The core move is a true, anonymous third-party story in Found about someone else who waited on treatment and what waiting cost them. It is not scripted filler, and it is not agree-first-then-ask alone. Never invent stories.
 
 | Objection | Response |
 |-----------|----------|
 | "Is this a training course?" | No. A course is watched once; Bella is a loop run every week. |
-| "Do we have to record real patients?" | No. Role-play is fully synthetic and uses no patient data. |
+| "Do we have to record real patients?" | No. AI roleplay practice uses no patient data at all. |
 | "Does it work for our specialty?" | Personas run across specialties and difficulty levels. |
-| "What happens to recordings?" | Pending Nick's decision on Voice / HIPAA-BAA copy. Do not add new recording or BAA claims. |
-| "Does it replace our PMS?" | Pending Nick's decision on Treatment Desk. Do not add new Treatment Desk claims. |
+| "What happens to recordings?" | Real-consult features capture consent first. Recording stays off until a BAA is in place. Audio is deleted after 90 days. |
+| "Does it replace our PMS?" | Treatment Desk builds chairside estimates from the practice's own fees. It is an add-on, not a PMS replacement. |
+| "Does Bella give CE credit?" | No. |
 
 **Anti-persona:** Practices looking for a script to push more treatment regardless of need; anyone who wants high-pressure sales techniques.
 
@@ -142,7 +157,7 @@ Drafted from the live site copy (index, pricing, product pages, blog, privacy, t
 |-------|-------|
 | Reps before real patients | 14 personas, unlimited sessions |
 | Measured outcomes | Pending: do not invent accepted-and-paid figures |
-| Safe with patient data | Role-play uses no patient data. HIPAA/BAA copy is pending Nick's decision. |
+| Safe with patient data | AI roleplay practice uses no patient data at all. Treatment Desk and real-consult features are built for HIPAA compliance with a BAA. |
 
 ## Goals
 **Business goal:** New paying offices (Nick's reasoning is in the private file).
@@ -176,7 +191,7 @@ Drafted from the live site copy (index, pricing, product pages, blog, privacy, t
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
-| 2026-12-19 | Approved positioning: Bella is an AI roleplay practice tool for dental treatment coordinators, building toward improved case acceptance. Founded 2025 in Tustin, CA. Feel-Felt-Found is the core objection model. Voice, Treatment Desk, warmth meter, and HIPAA/BAA copy stay pending Nick's sign-off. | Nick, 2026-12-18/19; SEO & GEO audit | all copy, schema, llms.txt | active |
+| 2026-12-19 | Confirmed product architecture: Bella is an AI roleplay practice tool for dental treatment coordinators. Bella Coach is the core product and includes the warmth meter; role-play uses no patient data. Bella Voice is a legitimate consult-coaching feature. Treatment Desk is a legitimate add-on; Treatment Desk and consult features handle patient data under HIPAA with a BAA. Feel-Felt-Found is the core objection model. Founded 2025 in Tustin, CA. Instagram and TikTok are @belladentalcoach. | Nick Fairbanks, 2026-12-18 | all copy, schema, llms.txt | active |
 | 2026-11-19 | Only email addresses Reoon marks "verified" are safe to cold-email; "risky" ones bounce | Risky addresses bounced far more often than verified ones (2026-11-16; counts in the private file); Nick made it the rule 2026-11-20 | cold-email, prospecting | active |
 | 2026-11-19 | Organization schema says "Bella Dental Coach" (alternateName "Bella"); visible brand stays "Bella" | SEO audit: "Bella" alone is ambiguous in search | schema, about page | active |
 | 2026-11-15 | Every cold email is about case acceptance; never promise a lift | Nick's direction; FTC substantiation | cold-email, ads, copy | active |
@@ -188,6 +203,7 @@ Drafted from the live site copy (index, pricing, product pages, blog, privacy, t
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v5 (2026-12-19) — Recorded Nick's confirmed full product architecture: Bella Coach core AI roleplay plus warmth meter with no patient data; Bella Voice as a legitimate consult-coaching feature; Treatment Desk as an add-on with HIPAA/BAA; Feel-Felt-Found; no CE credit; updated @belladentalcoach Instagram and TikTok handles.
 - v4 (2026-12-19) — Brought positioning up to Nick's approved definition, category phrase, Feel-Felt-Found model, hard facts, 2025 founding year, and the pending-decision hold on Voice, Treatment Desk, warmth meter, and HIPAA/BAA copy.
 - v3 (2026-11-20) — Split for a public repo: prices, current metrics, customer count and Nick's quote moved to the git-ignored private file. Calendar booking live; cold email resumed verified-only.
 - v2 (2026-11-19) — Set the one KPI (walkthroughs booked → held → paying) and the lead log; pricing now off the site; outbound ICP; competitor names from the Nov 19 audit; "Bella Dental Coach" in schema; real current metrics; new learnings from cold email.

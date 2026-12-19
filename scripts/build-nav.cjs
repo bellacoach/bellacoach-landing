@@ -6,7 +6,7 @@
 //
 // Products-first, Videa-style (Nick, 2026-10-18): products grouped by the job
 // they do, each with an icon and a one-line description. No pricing link: the
-// pricing page was removed and /pricing redirects to Book a demo (vercel.json).
+// pricing page was removed and /pricing redirects to Book a 15-minute demo (vercel.json).
 const fs = require('fs')
 const path = require('path')
 const root = path.join(__dirname, '..')
@@ -102,8 +102,8 @@ function menu(m, current) {
 }
 
 function nav(opts) {
-  const cta = opts.cta === 'modal' ? '\n      <a href="#book-demo" class="cta" data-demo>Book a demo</a>'
-    : opts.cta === 'link' ? '\n      <a href="/#book-demo" class="cta" data-demo data-cta="nav">Book a demo</a>' : ''
+  const cta = opts.cta === 'modal' ? '\n      <a href="#book-demo" class="cta" data-demo>Book a 15-minute demo</a>'
+    : opts.cta === 'link' ? '\n      <a href="/#book-demo" class="cta" data-demo data-cta="nav">Book a 15-minute demo</a>' : ''
   return `<div class="nav-outer" id="nav">
   <div class="pill">
     <a href="/" class="brand">

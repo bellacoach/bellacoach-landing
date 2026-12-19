@@ -67,7 +67,7 @@
     overlay.innerHTML =
       '<div class="bk-card" id="demoModalCard" role="dialog" aria-modal="true" aria-labelledby="bkTitle">' +
       '<button class="modal-close" type="button" aria-label="Close">&#10005;</button>' +
-      '<div class="mform"><h3 id="bkTitle">Book a walkthrough</h3>' +
+      '<div class="mform"><h3 id="bkTitle">Book a 15-minute demo</h3>' +
       '<p class="msub">Tell us a bit about your practice. We&#8217;ll be in touch within 24 hours to schedule 15 minutes.</p>' +
       FORM + '</div>' +
       '<div class="mthanks"><h3>Thanks, we&#8217;ll be in touch.</h3><p>We&#8217;ll reach out within 24 hours to schedule your 15 minutes.</p></div>' +
