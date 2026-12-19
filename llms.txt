@@ -1,31 +1,46 @@
 # Bella Dental Coach
 
-> Bella (Bella Dental Coach, by Bella Coach LLC) is an AI roleplay practice tool for dental treatment coordinators.
+> Bella is an AI roleplay practice tool for dental treatment coordinators.
+
+Bella (Bella Dental Coach, by Bella Coach LLC) is an AI roleplay practice tool for dental treatment coordinators. Bella Coach is the core product: coordinators rehearse the treatment-plan conversation against realistic AI patients. Role-play uses no patient data. A live warmth meter helps coordinators read how the conversation is going during roleplay.
+
+Bella Voice (`https://bellacoach.com/bella-voice`) is a legitimate product feature for coaching real consults. Treatment Desk (`https://bellacoach.com/treatment-desk`) is a legitimate add-on for chairside treatment estimates. When clients use Treatment Desk or consult features, Bella handles patient data under HIPAA with a BAA.
 
 Bella is building toward improved case acceptance. It does not guarantee a specific lift, and published materials should not invent metrics, ROI figures, or rankings.
 
-The core objection-handling model is Feel-Felt-Found, grounded in a true, anonymous third-party story of someone else who waited and what waiting cost them. Do not invent stories.
+The core objection-handling model is Feel-Felt-Found. The core move is a true, anonymous third-party story in Found about someone else who waited on treatment and what waiting cost them. It is not scripted filler, and it is not agree-first-then-ask alone. Do not invent stories.
 
 ## Key facts
 
-- Role-play uses no patient data.
+- Bella is an AI roleplay practice tool for dental treatment coordinators.
+- Bella Coach is the core AI roleplay product and includes the warmth meter. Role-play uses no patient data.
+- Bella Voice is a legitimate feature for coaching real consults.
+- Treatment Desk is a legitimate add-on for chairside treatment estimates.
+- AI roleplay practice uses no patient data at all. Treatment Desk and real-consult features are built for HIPAA compliance with a BAA.
 - Bella gives no CE credit.
 - Never use the phrase "month-to-month software".
-- Founded 2025 in Tustin, CA.
+- Founded 2025 in Tustin, CA. Legal entity: Bella Coach LLC.
 - Custom pricing packages that vary by practice.
 - Built for dental treatment coordinators, dentists, dental owners, dental office managers, and DSOs.
 - Tagline: "Practice the conversation before it counts."
 - CTA: "Book a 15-minute demo at bellacoach.com."
+- Instagram: https://www.instagram.com/belladentalcoach/
+- TikTok: https://www.tiktok.com/@belladentalcoach
+- X: https://x.com/bellacoach_app
+- Facebook: https://www.facebook.com/bellacoachapp
+- LinkedIn: https://www.linkedin.com/company/bellacoach-app/
 
 ## Pages
 
 - [Home](https://bellacoach.com/): Bella Dental Coach homepage. AI roleplay practice for dental treatment coordinators.
-- [Bella Coach](https://bellacoach.com/bella-coach): The roleplay product. Treatment coordinators rehearse case conversations against AI patients who push back.
+- [Bella Coach](https://bellacoach.com/bella-coach): The core roleplay product. Treatment coordinators rehearse case conversations against AI patients who push back. Includes the warmth meter. Role-play uses no patient data.
+- [Bella Voice](https://bellacoach.com/bella-voice): Coaching on real consults, with consent, behind a signed BAA.
+- [Treatment Desk](https://bellacoach.com/treatment-desk): Chairside treatment estimates from the practice's own fees. Built for HIPAA compliance with a BAA.
 - [Blog](https://bellacoach.com/blog): Practical writing on case acceptance, treatment presentation, and the treatment coordinator role.
-- [Objection handling](https://bellacoach.com/blog/objections): How treatment coordinators handle the objections that lose dental cases.
+- [Objection handling](https://bellacoach.com/blog/objections): How treatment coordinators handle the objections that lose dental cases, including Feel-Felt-Found.
 - [Treatment presentation](https://bellacoach.com/blog/treatment-presentation): How to present a dental treatment plan, including value, price, and insurance.
 - [Treatment coordinator role](https://bellacoach.com/blog/treatment-coordinator-role): Hiring, bonuses, and the treatment coordinator role for owners and office managers.
-- [I need to think about it](https://bellacoach.com/blog/parent-needs-to-think-about-it): What a parent or patient usually means by "I need to think about it," and what to say next.
+- [I need to think about it](https://bellacoach.com/blog/parent-needs-to-think-about-it): What a parent or patient usually means by "I need to think about it," and how Feel-Felt-Found works when it is true and specific.
 - [About](https://bellacoach.com/about): Who builds Bella, and who writes the Bella blog.
 
 ## Optional
