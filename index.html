@@ -335,6 +335,14 @@ a.nav-dd__item:hover{background:#faf9f8}
   /* The office photo is back (Nick, 2026-10-18: he preferred the TC room to
      the abstract light). */
   background-image: url('/images/hero-header.png');
+  background-image: -webkit-image-set(
+    url('/images/hero-header.webp') type('image/webp'),
+    url('/images/hero-header.png') type('image/png')
+  );
+  background-image: image-set(
+    url('/images/hero-header.webp') type('image/webp'),
+    url('/images/hero-header.png') type('image/png')
+  );
   background-size: cover;
   background-position: 50% 46%;
   background-repeat: no-repeat;
@@ -909,7 +917,7 @@ a.nav-dd__item:hover{background:#faf9f8}
       "logo": "https://bellacoach.com/bella-logo.png",
       "email": "nick@bellacoach.com",
       "founder": { "@type": "Person", "name": "Nick Fairbanks" },
-      "foundingDate": "2026",
+      "foundingDate": "2025",
       "description": "AI coaching software for dental treatment coordinators.",
       "sameAs": [
         "https://www.instagram.com/bellacoach.app",
@@ -952,10 +960,74 @@ a.nav-dd__item:hover{background:#faf9f8}
   ]
 }
 </script>
+<script type="application/ld+json" data-faq>
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is Bella actually for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Treatment coordinators, and anyone else who ends up presenting treatment — office managers, associates stepping into case presentation, front desk covering a consult. If someone in your practice sits down and explains a plan and a number, Bella is for them — from single-location practices to dental groups and DSOs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this a training course?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A course is something a team watches once. Bella is a loop they run every week: rehearse against a patient who pushes back, present the real case, review what actually happened, then carry that into the next rehearsal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we have to record real patients to get value out of it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Role-play stands entirely on its own — unlimited reps against AI patients, scored, with no patient data involved at all. Recording real consults is a separate capability behind its own gates, and plenty of practices will start without it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to a recording?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consent is captured before anything is recorded. Audio is deleted after 90 days; the transcript and the coaching survive it, so the lesson outlives the recording. Recording stays switched off for an account until a BAA is in place — that is a gate in the software, not a policy we ask people to remember."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work for our specialty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Personas run across specialties and difficulty levels, and the estimate side prices from your own fee schedule rather than a generic one. The conversation a parent has about ortho is not the conversation an adult has about a crown, and the personas reflect that."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from generic sales training?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Generic training teaches a script. Bella scores against your own playbook, and then against what the conversation actually produced — whether the case was accepted and paid, by coordinator and by office. It is measured where it matters, not self-reported."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on how many offices you have and which products you use. Book a demo and we’ll put together a plan and a quote for your practice."
+      }
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="/glow.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/glow.css"></noscript>
 <script src="/glow.js" defer></script>
 <link rel="stylesheet" href="/star.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/star.css"></noscript>
-<script src="/tracking.js"></script>
+<script src="/tracking.js" defer></script>
 <link rel="stylesheet" href="/nav.css">
 <style>
 /* ---- What a better conversation is worth (value only; was on /pricing) ---- */
