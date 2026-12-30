@@ -10,7 +10,9 @@
      the app link           → sign_in_click
      #whyVideo, #meetAudio  → video_start, audio_play (once each)
    and /#book-demo on any page opens the modal, so off-page CTAs (the blog)
-   land on the form rather than at the bottom of the homepage. */
+   land on the form rather than at the bottom of the homepage. /demo is
+   rewritten to the homepage and opens the same modal, without the hash
+   scroll, so a campaign link can land on the booking popup. */
 (function () {
   var GA_ID = 'G-7FVZ87TK7H';
   var PIXEL_ID = '1379062707534315';
@@ -210,7 +212,8 @@
       io.observe(end);
     }
 
-    if (location.hash === '#book-demo') {
+    var demoPath = location.pathname.replace(/\/$/, '') === '/demo';
+    if (location.hash === '#book-demo' || demoPath) {
       var opener = document.querySelector('[data-demo]');
       if (opener) opener.click();
     }
